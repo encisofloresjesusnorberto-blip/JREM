@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none" stroke="white" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Fleet Globe -->
+  <circle cx="50" cy="50" r="38" fill="white" fill-opacity="0.15" />
+  <line x1="12" y1="50" x2="88" y2="50" />
+  <ellipse cx="50" cy="50" rx="18" ry="38" />
+</svg>

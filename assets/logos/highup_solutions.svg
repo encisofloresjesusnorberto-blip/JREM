@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 240" width="100%" height="100%">
+  <defs>
+    <!-- Arrow gradient: yellow to vibrant orange -->
+    <linearGradient id="arrowGrad" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f59e0b" />
+      <stop offset="30%" stop-color="#f97316" />
+      <stop offset="100%" stop-color="#ea580c" />
+    </linearGradient>
+
+    <!-- Bar 1 (left): bright cyan-blue -->
+    <linearGradient id="bar1Grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0ea5e9" />
+      <stop offset="100%" stop-color="#0284c7" />
+    </linearGradient>
+
+    <!-- Bar 2 (center): royal blue -->
+    <linearGradient id="bar2Grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0284c7" />
+      <stop offset="100%" stop-color="#0369a1" />
+    </linearGradient>
+
+    <!-- Bar 3 (right): deep navy blue -->
+    <linearGradient id="bar3Grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#003882" />
+      <stop offset="100%" stop-color="#002255" />
+    </linearGradient>
+
+    <filter id="subtleDrop" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-opacity="0.15" />
+    </filter>
+  </defs>
+
+  <!-- Left Icon Group -->
+  <g transform="translate(10, 10)">
+    <!-- Ascending Bars -->
+    <!-- Bar 1 (Left, Shortest) -->
+    <path d="M 52,142 
+             L 94,136 
+             A 6,6 0 0 1 101,142 
+             L 101,196 
+             A 6,6 0 0 1 95,202 
+             L 56,202 
+             A 6,6 0 0 1 50,196 
+             L 47,146 
+             A 6,6 0 0 1 52,142 Z" 
+          fill="url(#bar1Grad)" />
+
+    <!-- Bar 2 (Center, Medium) -->
+    <path d="M 112,86 
+             L 154,80 
+             A 6,6 0 0 1 161,86 
+             L 161,196 
+             A 6,6 0 0 1 155,202 
+             L 116,202 
+             A 6,6 0 0 1 110,196 
+             L 108,90 
+             A 6,6 0 0 1 112,86 Z" 
+          fill="url(#bar2Grad)" />
+
+    <!-- Bar 3 (Right, Tallest) -->
+    <path d="M 172,76 
+             L 214,70 
+             A 6,6 0 0 1 221,76 
+             L 221,196 
+             A 6,6 0 0 1 215,202 
+             L 176,202 
+             A 6,6 0 0 1 170,196 
+             L 168,80 
+             A 6,6 0 0 1 172,76 Z" 
+          fill="url(#bar3Grad)" />
+
+    <!-- Swooping Orange Arrow -->
+    <!-- Path swoops up from bottom-left crossing over and ending in arrowhead -->
+    <path d="M 38,124 
+             C 80,118 135,84 190,44 
+             L 182,34 
+             L 242,32 
+             L 224,90 
+             L 208,76 
+             C 162,108 108,135 44,136 
+             C 40,136 36,132 38,124 Z" 
+          fill="url(#arrowGrad)" 
+          filter="url(#subtleDrop)" />
+  </g>
+
+  <!-- HighUp Text -->
+  <text x="270" y="142" 
+        font-family="'IBM Plex Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" 
+        font-weight="900" 
+        font-size="106" 
+        letter-spacing="-1.5px"
+        fill="#002661">HighUp</text>
+
+  <!-- Solutions Text -->
+  <text x="272" y="202" 
+        font-family="'IBM Plex Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" 
+        font-weight="700" 
+        font-size="44" 
+        letter-spacing="-0.5px"
+        fill="#002661">Solutions</text>
+</svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none" stroke="white" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Hammer Head -->
+  <path d="M 62 16 L 80 34 L 70 44 L 60 34 L 32 62 C 30 64 26 64 24 62 L 20 58 C 18 56 18 52 20 50 L 48 22 L 58 32 L 68 22 Z" />
+  <!-- Handle -->
+  <path d="M 28 66 L 14 80 C 11 83 17 89 20 86 L 34 72" />
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none" stroke="white" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Cluster 3 nodes -->
+  <circle cx="50" cy="25" r="12" fill="white" fill-opacity="0.15" />
+  <circle cx="24" cy="72" r="12" fill="white" fill-opacity="0.15" />
+  <circle cx="76" cy="72" r="12" fill="white" fill-opacity="0.15" />
+  <line x1="50" y1="37" x2="31" y2="62" stroke-width="4" />
+  <line x1="50" y1="37" x2="69" y2="62" stroke-width="4" />
+  <line x1="36" y1="72" x2="64" y2="72" stroke-width="4" />
+</svg>

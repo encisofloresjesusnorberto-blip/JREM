@@ -1,0 +1,8 @@
+{
+  "name": "Remix JREM DBA - Monitoreo Centralizado de Bases de Datos",
+  "description": "Sistema empresarial de inventario y monitoreo para Oracle, PostgreSQL, MariaDB, MySQL, MongoDB y SQL Server con consultas dinámicas y soporte Python Windows.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

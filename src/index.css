@@ -1,0 +1,160 @@
+@import "tailwindcss";
+
+/* ============================================================ */
+/* THEME-AWARE MODERN SLEEK SCROLLBARS                          */
+/* Replaces ugly native OS scrollbars across all browsers       */
+/* ============================================================ */
+
+/* Global base scrollbar */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(148, 163, 184, 0.35) transparent;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.35);
+  border-radius: 9999px;
+  border: 1px solid transparent;
+  background-clip: content-box;
+  transition: background-color 0.2s ease;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(148, 163, 184, 0.65);
+}
+
+/* Remove ugly Windows / browser scrollbar arrow buttons completely */
+::-webkit-scrollbar-button {
+  display: none !important;
+  width: 0 !important;
+  height: 0 !important;
+}
+
+::-webkit-scrollbar-corner {
+  background: transparent;
+}
+
+/* Theme: VERDE */
+[data-app-theme='verde'],
+.theme-verde {
+  scrollbar-color: rgba(16, 185, 129, 0.5) transparent;
+}
+[data-app-theme='verde'] ::-webkit-scrollbar-thumb,
+.theme-verde ::-webkit-scrollbar-thumb {
+  background: rgba(14, 116, 64, 0.55);
+}
+[data-app-theme='verde'] ::-webkit-scrollbar-thumb:hover,
+.theme-verde ::-webkit-scrollbar-thumb:hover {
+  background: rgba(14, 116, 64, 0.85);
+}
+
+/* Theme: AZUL */
+[data-app-theme='azul'],
+.theme-azul {
+  scrollbar-color: rgba(2, 132, 199, 0.5) transparent;
+}
+[data-app-theme='azul'] ::-webkit-scrollbar-thumb,
+.theme-azul ::-webkit-scrollbar-thumb {
+  background: rgba(2, 132, 199, 0.55);
+}
+[data-app-theme='azul'] ::-webkit-scrollbar-thumb:hover,
+.theme-azul ::-webkit-scrollbar-thumb:hover {
+  background: rgba(2, 132, 199, 0.85);
+}
+
+/* Theme: OBSCURO */
+[data-app-theme='obscuro'],
+.theme-obscuro {
+  scrollbar-color: rgba(52, 211, 153, 0.4) transparent;
+}
+[data-app-theme='obscuro'] ::-webkit-scrollbar-thumb,
+.theme-obscuro ::-webkit-scrollbar-thumb {
+  background: rgba(52, 211, 153, 0.45);
+}
+[data-app-theme='obscuro'] ::-webkit-scrollbar-thumb:hover,
+.theme-obscuro ::-webkit-scrollbar-thumb:hover {
+  background: rgba(52, 211, 153, 0.8);
+}
+
+/* Theme: CLARO */
+[data-app-theme='claro'],
+.theme-claro {
+  scrollbar-color: rgba(71, 85, 105, 0.45) transparent;
+}
+[data-app-theme='claro'] ::-webkit-scrollbar-thumb,
+.theme-claro ::-webkit-scrollbar-thumb {
+  background: rgba(71, 85, 105, 0.4);
+}
+[data-app-theme='claro'] ::-webkit-scrollbar-thumb:hover,
+.theme-claro ::-webkit-scrollbar-thumb:hover {
+  background: rgba(51, 65, 85, 0.75);
+}
+
+/* Theme: NARANJA FUEGO */
+[data-app-theme='fuego'],
+.theme-fuego {
+  scrollbar-color: rgba(250, 204, 21, 0.45) transparent;
+}
+[data-app-theme='fuego'] ::-webkit-scrollbar-thumb,
+.theme-fuego ::-webkit-scrollbar-thumb {
+  background: rgba(194, 65, 12, 0.55);
+}
+[data-app-theme='fuego'] ::-webkit-scrollbar-thumb:hover,
+.theme-fuego ::-webkit-scrollbar-thumb:hover {
+  background: rgba(250, 204, 21, 0.85);
+}
+
+/* ============================================================ */
+/* THEME: NARANJA FUEGO DEDICATED 6-COLOR OPTIMIZATION          */
+/* Palette: #16181d, #21242c, #2f1f18, #c2410c, #fefce8, #facc15 */
+/* ============================================================ */
+
+/* Solar yellow active buttons with deep obsidian typography for AAA contrast */
+[data-app-theme='fuego'] button.bg-\[\#facc15\],
+.theme-fuego button.bg-\[\#facc15\],
+[data-app-theme='fuego'] .bg-\[\#facc15\],
+.theme-fuego .bg-\[\#facc15\] {
+  color: #16181d !important;
+}
+
+[data-app-theme='fuego'] button.bg-\[\#facc15\] *,
+.theme-fuego button.bg-\[\#facc15\] *,
+[data-app-theme='fuego'] .bg-\[\#facc15\] *,
+.theme-fuego .bg-\[\#facc15\] * {
+  color: #16181d !important;
+}
+
+/* Non-engine icons in theme fuego rendered in Solar Yellow (#facc15) */
+[data-app-theme='fuego'] svg.lucide:not([data-engine-icon]):not(.engine-icon),
+.theme-fuego svg.lucide:not([data-engine-icon]):not(.engine-icon) {
+  color: #facc15;
+}
+
+/* Icons inside active solar yellow buttons remain obsidian (#16181d) for crisp contrast */
+[data-app-theme='fuego'] button.bg-\[\#facc15\] svg.lucide,
+.theme-fuego button.bg-\[\#facc15\] svg.lucide,
+[data-app-theme='fuego'] button.text-\[\#16181d\] svg.lucide,
+.theme-fuego button.text-\[\#16181d\] svg.lucide {
+  color: #16181d !important;
+}
+
+/* Utility to hide scrollbar while keeping scroll functionality */
+.no-scrollbar::-webkit-scrollbar {
+  display: none !important;
+  width: 0 !important;
+  height: 0 !important;
+}
+.no-scrollbar {
+  -ms-overflow-style: none !important;
+  scrollbar-width: none !important;
+}

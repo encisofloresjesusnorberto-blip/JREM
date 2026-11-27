@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none" stroke="white" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Primary DB (Left) -->
+  <ellipse cx="32" cy="24" rx="18" ry="8" fill="white" fill-opacity="0.15" />
+  <path d="M 14 24 V 44 C 14 48 22 52 32 52 C 42 52 50 48 50 44 V 24" />
+  <path d="M 14 44 V 64 C 14 68 22 72 32 72 C 42 72 50 68 50 64 V 44" />
+  <!-- Replica DB (Right) -->
+  <ellipse cx="68" cy="38" rx="18" ry="8" fill="white" fill-opacity="0.15" />
+  <path d="M 50 38 V 58 C 50 62 58 66 68 66 C 78 66 86 62 86 58 V 38" />
+  <path d="M 50 58 V 78 C 50 82 58 86 68 86 C 78 86 86 82 86 78 V 58" />
+  <!-- Sync Arrow -->
+  <path d="M 38 32 H 54 M 48 26 L 54 32 L 48 38" stroke-width="4" />
+</svg>
